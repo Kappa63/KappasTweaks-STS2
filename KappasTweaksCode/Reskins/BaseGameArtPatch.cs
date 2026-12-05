@@ -5,7 +5,7 @@ using KappasTweaks.KappasTweaksCode.Extensions;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 
-namespace KappasTweaks.KappasTweaksCode;
+namespace KappasTweaks.KappasTweaksCode.Reskins;
 
 internal static class BaseGameArtPatch
 {

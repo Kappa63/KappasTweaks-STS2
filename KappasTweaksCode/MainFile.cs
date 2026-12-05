@@ -1,3 +1,4 @@
+using System.Reflection;
 using Godot;
 using HarmonyLib;
 using KappasTweaks.KappasTweaksCode.Multiplayer;
@@ -21,8 +22,7 @@ public partial class MainFile : Node
 
         Harmony harmony = new(ModId);
 
-        harmony.PatchAll();
+        ContentToggles.Register(Assembly.GetExecutingAssembly(), harmony, KappasTweaksLocationIcon.Initialize);
 
-        KappasTweaksLocationIcon.Initialize();
     }
 }

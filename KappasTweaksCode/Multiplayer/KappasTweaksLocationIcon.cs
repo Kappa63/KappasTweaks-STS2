@@ -113,6 +113,7 @@ public abstract class KappasTweaksLocationIcon
 
 // Room is the only state with no icon of its own, so a custom icon fills that gap without ever hiding the map,
 // deck or draw pile icons a teammate would otherwise expect when they actually open something.
+[AlwaysOn]
 [HarmonyPatch(typeof(ScreenStateTracker), "GetCurrentScreen")]
 internal static class LocationIconScreenPatch
 {
@@ -126,6 +127,7 @@ internal static class LocationIconScreenPatch
 
 // Vanilla's switch throws on anything it does not know, which would take down any client that receives a custom
 // value -- including one sent by a different mod. Swallow the whole custom range, not just our own slots.
+[AlwaysOn]
 [HarmonyPatch(typeof(NetScreenTypeExtensions), nameof(NetScreenTypeExtensions.GetLocationIcon))]
 internal static class LocationIconTexturePatch
 {
